@@ -92,6 +92,6 @@ Ideias, relatos de bugs e contribuições são bem-vindos como
 
 ## Licença
 
-Previsto: licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha,
+Licença dupla [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), à sua escolha,
 como é comum em projetos Rust. O kernel Linux e os demais componentes incluídos mantêm suas próprias
 licenças.

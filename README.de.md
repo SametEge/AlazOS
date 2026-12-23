@@ -93,6 +93,6 @@ Ideen, Fehlerberichte und Beiträge sind als
 
 ## Lizenz
 
-Geplant: doppelt lizenziert unter [MIT](LICENSE-MIT) oder [Apache-2.0](LICENSE-APACHE), nach Ihrer Wahl,
+Doppelt lizenziert unter [MIT](LICENSE-MIT) oder [Apache-2.0](LICENSE-APACHE), nach Ihrer Wahl,
 wie bei Rust-Projekten üblich. Der Linux-Kernel und andere enthaltene Komponenten behalten ihre eigenen
 Lizenzen.

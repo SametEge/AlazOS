@@ -93,6 +93,6 @@ d'[issues](https://github.com/SametEge/AlazOS/issues) et de pull requests.
 
 ## Licence
 
-Prévu : double licence [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), au choix,
+Double licence [MIT](LICENSE-MIT) ou [Apache-2.0](LICENSE-APACHE), au choix,
 comme c'est courant pour les projets Rust. Le noyau Linux et les autres composants inclus conservent
 leurs propres licences.

@@ -98,7 +98,7 @@ cd AlazOS
 
 ## الترخيص
 
-المخطَّط: ترخيص مزدوج بموجب [MIT](LICENSE-MIT) أو [Apache-2.0](LICENSE-APACHE)، حسب اختيارك،
+ترخيص مزدوج بموجب [MIT](LICENSE-MIT) أو [Apache-2.0](LICENSE-APACHE)، حسب اختيارك،
 كما هو شائع في مشاريع Rust. تحتفظ نواة Linux والمكوّنات الأخرى المضمّنة بتراخيصها
 الخاصة.
 

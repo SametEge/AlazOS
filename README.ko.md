@@ -86,4 +86,4 @@ cd AlazOS
 
 ## 라이선스
 
-계획: [MIT](LICENSE-MIT) 또는 [Apache-2.0](LICENSE-APACHE) 중 원하는 쪽을 선택할 수 있는 이중 라이선스이며, 이는 Rust 프로젝트에서 흔한 방식입니다. Linux 커널과 기타 포함된 구성 요소는 각자의 라이선스를 따릅니다.
+[MIT](LICENSE-MIT) 또는 [Apache-2.0](LICENSE-APACHE) 중 원하는 쪽을 선택할 수 있는 이중 라이선스이며, 이는 Rust 프로젝트에서 흔한 방식입니다. Linux 커널과 기타 포함된 구성 요소는 각자의 라이선스를 따릅니다.

@@ -92,6 +92,6 @@ Ideas, bug reports and contributions are welcome as
 
 ## License
 
-Planned: dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option,
+Dual-licensed under [MIT](LICENSE-MIT) or [Apache-2.0](LICENSE-APACHE), at your option,
 as is common for Rust projects. The Linux kernel and other included components keep their own
 licenses.

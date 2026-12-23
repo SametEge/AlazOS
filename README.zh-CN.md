@@ -86,4 +86,4 @@ cd AlazOS
 
 ## 许可证
 
-计划：采用 [MIT](LICENSE-MIT) 或 [Apache-2.0](LICENSE-APACHE) 双重许可，由你任选其一，这在 Rust 项目中很常见。Linux 内核及其他随附组件保留各自的许可证。
+采用 [MIT](LICENSE-MIT) 或 [Apache-2.0](LICENSE-APACHE) 双重许可，由你任选其一，这在 Rust 项目中很常见。Linux 内核及其他随附组件保留各自的许可证。

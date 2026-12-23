@@ -92,6 +92,6 @@ ve pull request olarak memnuniyetle karşılanır.
 
 ## Lisans
 
-Planlanan: Rust projelerinde yaygın olduğu gibi, tercihe bağlı olarak [MIT](LICENSE-MIT) ya da
-[Apache-2.0](LICENSE-APACHE) çift lisansı. Linux çekirdeği ve dahil edilen diğer bileşenler kendi
-lisanslarını korur.
+Rust projelerinde yaygın olduğu gibi, tercihe bağlı olarak [MIT](LICENSE-MIT) ya da
+[Apache-2.0](LICENSE-APACHE) çift lisansıyla sunulur. Linux çekirdeği ve dahil edilen diğer
+bileşenler kendi lisanslarını korur.
